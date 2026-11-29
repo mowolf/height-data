@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "IS",
  "name": "Iceland",
- "built_at": "2026-11-18T03:01:43Z",
+ "built_at": "2026-11-29T13:47:54Z",
  "buffer_km": 50,
  "bbox": [
   -24.5399,
@@ -363,11 +363,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/IS.202611180301.sqlite.deflate",
-  "bytes": 382903,
-  "uncompressed_bytes": 970752,
-  "sha256": "d9c0b4ffebaa941a12b8dba1c9300ff9fe2cdf5c57dcd10845ae16df41e73e56",
+  "path": "peaks/IS.202611291347.sqlite.deflate",
+  "bytes": 420883,
+  "uncompressed_bytes": 1097728,
+  "sha256": "92d51118c20c8a7f6ee466542849f9d3828ea0ff08b9a7a32d261bfa4beeeb9a",
   "count": 3836,
+  "huts": 130,
   "schema_version": 1
  },
  "neighbours": []

@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "IT",
  "name": "Italy",
- "built_at": "2026-11-18T03:01:47Z",
+ "built_at": "2026-11-29T15:45:19Z",
  "buffer_km": 50,
  "bbox": [
   6.6027,
@@ -828,11 +828,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/IT.202611180301.sqlite.deflate",
-  "bytes": 8829035,
-  "uncompressed_bytes": 19795968,
-  "sha256": "c2be046878fe677311895bc02fe3f0126050657f29a42e0da6ac038e09400f09",
-  "count": 80303,
+  "path": "peaks/IT.202611291545.sqlite.deflate",
+  "bytes": 10868299,
+  "uncompressed_bytes": 24850432,
+  "sha256": "401f18dd5afa44e928157d187a6f214125f61bac4551fcbed68e1d876f2f856e",
+  "count": 80365,
+  "huts": 21891,
   "schema_version": 1
  },
  "neighbours": [

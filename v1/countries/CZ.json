@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "CZ",
  "name": "Czech Republic",
- "built_at": "2026-11-18T02:58:40Z",
+ "built_at": "2026-11-29T11:57:27Z",
  "buffer_km": 50,
  "bbox": [
   12.0761,
@@ -228,11 +228,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/CZ.202611180258.sqlite.deflate",
-  "bytes": 3559256,
-  "uncompressed_bytes": 8155136,
-  "sha256": "25a15f692043e8b51c612d479739a2c1b1eb5f7d99d17e3b5aa3a251616c6c7a",
-  "count": 34299,
+  "path": "peaks/CZ.202611291157.sqlite.deflate",
+  "bytes": 4323120,
+  "uncompressed_bytes": 10608640,
+  "sha256": "f7a9800752cf03b9b46da831e4f79f19ac86c1521cd8cd7f4a4c047fe4c02338",
+  "count": 34314,
+  "huts": 1385,
   "schema_version": 1
  },
  "neighbours": [

@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "IM",
  "name": "Isle of Man",
- "built_at": "2026-11-18T03:01:41Z",
+ "built_at": "2026-11-29T13:43:44Z",
  "buffer_km": 50,
  "bbox": [
   -4.7902,
@@ -58,11 +58,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/IM.202611180301.sqlite.deflate",
-  "bytes": 188190,
-  "uncompressed_bytes": 454656,
-  "sha256": "3c25d76e93417fc7f3410296057f61c5d5f2af181564b590c702d9e583ee5a43",
-  "count": 1593,
+  "path": "peaks/IM.202611291343.sqlite.deflate",
+  "bytes": 259908,
+  "uncompressed_bytes": 708608,
+  "sha256": "6cf1366f90038e28ca0a373064fa201b56aa5a593ab2c8af3c0d96978ba5b306",
+  "count": 1595,
+  "huts": 39,
   "schema_version": 1
  },
  "neighbours": [

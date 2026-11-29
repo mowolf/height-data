@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "BY",
  "name": "Belarus",
- "built_at": "2026-11-18T02:58:18Z",
+ "built_at": "2026-11-29T11:41:46Z",
  "buffer_km": 50,
  "bbox": [
   23.1656,
@@ -337,11 +337,12 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/BY.202611180258.sqlite.deflate",
-  "bytes": 126853,
-  "uncompressed_bytes": 331776,
-  "sha256": "c269da32e2d4a9073e2f1320402eb597f95f97b00154cd18109601b209911604",
+  "path": "peaks/BY.202611291141.sqlite.deflate",
+  "bytes": 160213,
+  "uncompressed_bytes": 462848,
+  "sha256": "1f38c3ef8fa9e6016d084edf98156752bd2cb8d463a28e42b32ddcc3097c88b1",
   "count": 840,
+  "huts": 53,
   "schema_version": 1
  },
  "neighbours": [

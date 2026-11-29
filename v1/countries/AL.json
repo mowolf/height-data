@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "AL",
  "name": "Albania",
- "built_at": "2026-11-18T02:57:16Z",
+ "built_at": "2026-11-29T11:30:54Z",
  "buffer_km": 50,
  "bbox": [
   19.272,
@@ -173,11 +173,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/AL.202611180257.sqlite.deflate",
-  "bytes": 1742271,
-  "uncompressed_bytes": 4091904,
-  "sha256": "c14584f115fc60a69e191ad18353a5834e7b88795c418ea6f1e66bed0c08deeb",
-  "count": 15298,
+  "path": "peaks/AL.202611291130.sqlite.deflate",
+  "bytes": 1881872,
+  "uncompressed_bytes": 4534272,
+  "sha256": "d84a2853b82e3337245a4893af65623850f3d63c427787d85d98ee45df9ec184",
+  "count": 15290,
+  "huts": 683,
   "schema_version": 1
  },
  "neighbours": [

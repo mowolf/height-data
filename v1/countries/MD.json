@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "MD",
  "name": "Moldova",
- "built_at": "2026-11-18T03:02:45Z",
+ "built_at": "2026-11-29T13:49:22Z",
  "buffer_km": 50,
  "bbox": [
   26.6179,
@@ -118,11 +118,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/MD.202611180302.sqlite.deflate",
-  "bytes": 129839,
-  "uncompressed_bytes": 339968,
-  "sha256": "17b59e93f649c913f656cf823897450f460314acc02c25065804925cee9cc007",
+  "path": "peaks/MD.202611291349.sqlite.deflate",
+  "bytes": 136684,
+  "uncompressed_bytes": 397312,
+  "sha256": "95ba5b4c1d712c01bed3901eacfc62c084319c52ee3bf1c362cf6e8561c18c64",
   "count": 1152,
+  "huts": 16,
   "schema_version": 1
  },
  "neighbours": [

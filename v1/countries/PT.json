@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "PT",
  "name": "Portugal",
- "built_at": "2026-11-18T03:03:50Z",
+ "built_at": "2026-11-29T13:44:26Z",
  "buffer_km": 50,
  "bbox": [
   -31.2849,
@@ -263,11 +263,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/PT.202611180303.sqlite.deflate",
-  "bytes": 730976,
-  "uncompressed_bytes": 1765376,
-  "sha256": "a647ffd315ca54927e2cf99416b059ecab83251b02252255df7c5c604ad61af1",
-  "count": 7820,
+  "path": "peaks/PT.202611291344.sqlite.deflate",
+  "bytes": 831554,
+  "uncompressed_bytes": 2076672,
+  "sha256": "87d392a571bfe3089c390bc14fb0db40844e9a92ee2bad7c13d7baf6c9f40354",
+  "count": 7824,
+  "huts": 562,
   "schema_version": 1
  },
  "neighbours": [

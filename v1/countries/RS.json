@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "RS",
  "name": "Serbia",
- "built_at": "2026-11-18T03:04:06Z",
+ "built_at": "2026-11-29T15:55:31Z",
  "buffer_km": 50,
  "bbox": [
   18.845,
@@ -278,11 +278,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/RS.202611180304.sqlite.deflate",
-  "bytes": 2649755,
-  "uncompressed_bytes": 6246400,
-  "sha256": "f4f8a514f1eccce665cceb1384803fd97075f051c241b428d72f1742a53b81e9",
-  "count": 23439,
+  "path": "peaks/RS.202611291555.sqlite.deflate",
+  "bytes": 2866958,
+  "uncompressed_bytes": 6971392,
+  "sha256": "14062c60428eb8ca22be245a2fafa07f88a2e2674cffd9bd7ffccdb90ee1548a",
+  "count": 23498,
+  "huts": 1073,
   "schema_version": 1
  },
  "neighbours": [

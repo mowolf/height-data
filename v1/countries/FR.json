@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "FR",
  "name": "France",
- "built_at": "2026-11-18T03:00:10Z",
+ "built_at": "2026-11-29T13:12:26Z",
  "buffer_km": 50,
  "bbox": [
   -5.1328,
@@ -848,11 +848,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/FR.202611180300.sqlite.deflate",
-  "bytes": 6309371,
-  "uncompressed_bytes": 14065664,
-  "sha256": "2f76c722a32ffb9158b2356a4dfdd01519f522874e7f2cc9c92a58724825b675",
-  "count": 55999,
+  "path": "peaks/FR.202611291312.sqlite.deflate",
+  "bytes": 8062313,
+  "uncompressed_bytes": 18964480,
+  "sha256": "0584e48d2843bcfc1439ed66c462142e068aff0241dc1bf448202c3e2bab66f9",
+  "count": 56037,
+  "huts": 12411,
   "schema_version": 1
  },
  "neighbours": [

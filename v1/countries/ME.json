@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "ME",
  "name": "Montenegro",
- "built_at": "2026-11-18T03:02:48Z",
+ "built_at": "2026-11-29T15:53:34Z",
  "buffer_km": 50,
  "bbox": [
   18.4335,
@@ -103,11 +103,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/ME.202611180302.sqlite.deflate",
-  "bytes": 1517771,
-  "uncompressed_bytes": 3645440,
-  "sha256": "bb94b05a4660a7920ed8fcc2ff1137ed713452e2244a148fd8c95ff33b791c8d",
-  "count": 13834,
+  "path": "peaks/ME.202611291553.sqlite.deflate",
+  "bytes": 1634115,
+  "uncompressed_bytes": 4046848,
+  "sha256": "727345efaf32676f671c35263046a68860f644b4257475dace2bb654255e213f",
+  "count": 13830,
+  "huts": 584,
   "schema_version": 1
  },
  "neighbours": [

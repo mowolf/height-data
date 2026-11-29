@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "AD",
  "name": "Andorra",
- "built_at": "2026-11-18T02:57:10Z",
+ "built_at": "2026-11-29T11:31:04Z",
  "buffer_km": 50,
  "bbox": [
   1.4065,
@@ -73,11 +73,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/AD.202611180257.sqlite.deflate",
-  "bytes": 1222550,
-  "uncompressed_bytes": 2912256,
-  "sha256": "8e094538bcba6dcbe6c2d286312f7eca921c1c6f0c9b632e0312b615d60a5f8c",
-  "count": 10429,
+  "path": "peaks/AD.202611291131.sqlite.deflate",
+  "bytes": 1628809,
+  "uncompressed_bytes": 4288512,
+  "sha256": "1e5672295af0bb8e52170a63a2fc01a2485cc56549c29b4ecf8579acedec5928",
+  "count": 10426,
+  "huts": 1558,
   "schema_version": 1
  },
  "neighbours": [

@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "SI",
  "name": "Slovenia",
- "built_at": "2026-11-18T03:04:38Z",
+ "built_at": "2026-11-29T13:38:36Z",
  "buffer_km": 50,
  "bbox": [
   13.3653,
@@ -168,11 +168,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/SI.202611180304.sqlite.deflate",
-  "bytes": 3215297,
-  "uncompressed_bytes": 7389184,
-  "sha256": "b53d369a933b2d34cc633fe3615fbb638af76fbfcb61bdb1b8719c6d91b569a6",
-  "count": 32869,
+  "path": "peaks/SI.202611291338.sqlite.deflate",
+  "bytes": 3777764,
+  "uncompressed_bytes": 8990720,
+  "sha256": "b59c9d1a9e624b0711d1388d3161619f22b19792c61f1454ebe16cd44973e72c",
+  "count": 32877,
+  "huts": 2889,
   "schema_version": 1
  },
  "neighbours": [

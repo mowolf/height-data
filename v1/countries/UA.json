@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "UA",
  "name": "Ukraine",
- "built_at": "2026-11-18T03:05:00Z",
+ "built_at": "2026-11-29T14:04:11Z",
  "buffer_km": 50,
  "bbox": [
   22.1328,
@@ -718,11 +718,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/UA.202611180305.sqlite.deflate",
-  "bytes": 1219005,
-  "uncompressed_bytes": 2895872,
-  "sha256": "c7991a461def79ebde30c339a24ee557a238f9d30d0306be287fdd1741868cb3",
-  "count": 11170,
+  "path": "peaks/UA.202611291404.sqlite.deflate",
+  "bytes": 1447336,
+  "uncompressed_bytes": 3686400,
+  "sha256": "69b156895660206f13614958a0b038525f2363f4f918926da3a51e1db7983194",
+  "count": 11200,
+  "huts": 482,
   "schema_version": 1
  },
  "neighbours": [

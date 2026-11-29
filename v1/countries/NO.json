@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "NO",
  "name": "Norway",
- "built_at": "2026-11-18T03:03:06Z",
+ "built_at": "2026-11-29T14:55:16Z",
  "buffer_km": 50,
  "bbox": [
   -9.1174,
@@ -1173,11 +1173,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/NO.202611180303.sqlite.deflate",
-  "bytes": 3714746,
-  "uncompressed_bytes": 8802304,
-  "sha256": "de1a2bd3e7bf8e450fe5938e118bd88768cb8601923c57da22532df53bc22303",
-  "count": 37440,
+  "path": "peaks/NO.202611291455.sqlite.deflate",
+  "bytes": 4057768,
+  "uncompressed_bytes": 9904128,
+  "sha256": "65da7b182e20370121d831395a0669f89a77f22e6b7d430dde762731f3e8976f",
+  "count": 37450,
+  "huts": 1970,
   "schema_version": 1
  },
  "neighbours": [

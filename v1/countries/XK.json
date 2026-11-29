@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "XK",
  "name": "Kosovo",
- "built_at": "2026-11-18T03:05:20Z",
+ "built_at": "2026-11-29T14:02:36Z",
  "buffer_km": 50,
  "bbox": [
   20.0248,
@@ -138,11 +138,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/XK.202611180305.sqlite.deflate",
-  "bytes": 1684704,
-  "uncompressed_bytes": 4001792,
-  "sha256": "84d8b8b55786282844c215fed221c0bda77ad5817a8d949817805da533221470",
-  "count": 14874,
+  "path": "peaks/XK.202611291402.sqlite.deflate",
+  "bytes": 1818111,
+  "uncompressed_bytes": 4460544,
+  "sha256": "9662ef9551409b61a3e36b249c5ffe07c667c908b2dfef32b21c52ac04728854",
+  "count": 14868,
+  "huts": 541,
   "schema_version": 1
  },
  "neighbours": [

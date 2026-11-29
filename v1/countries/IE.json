@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "IE",
  "name": "Ireland",
- "built_at": "2026-11-18T03:01:37Z",
+ "built_at": "2026-11-29T13:10:29Z",
  "buffer_km": 50,
  "bbox": [
   -10.4782,
@@ -158,11 +158,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/IE.202611180301.sqlite.deflate",
-  "bytes": 420565,
-  "uncompressed_bytes": 1007616,
-  "sha256": "56de0eff6ff815cedeb06a51e63d26a4962a484916abf7d2c99cbbd3110f2b62",
-  "count": 3493,
+  "path": "peaks/IE.202611291310.sqlite.deflate",
+  "bytes": 492260,
+  "uncompressed_bytes": 1269760,
+  "sha256": "290fa8cacaef578f992eb7e274fe9f981bddacb9cb2f148427b23877257d4f23",
+  "count": 3496,
+  "huts": 25,
   "schema_version": 1
  },
  "neighbours": [

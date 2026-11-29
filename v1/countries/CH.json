@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "CH",
  "name": "Switzerland",
- "built_at": "2026-11-18T02:58:27Z",
+ "built_at": "2026-11-29T12:36:08Z",
  "buffer_km": 50,
  "bbox": [
   5.9548,
@@ -238,11 +238,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/CH.202611180258.sqlite.deflate",
-  "bytes": 3911137,
-  "uncompressed_bytes": 8892416,
-  "sha256": "19c5da1bb706a7e74c2e914362807a18d91ac0673caea4b3ed75cd597eee4e5f",
-  "count": 33122,
+  "path": "peaks/CH.202611291236.sqlite.deflate",
+  "bytes": 5763837,
+  "uncompressed_bytes": 13586432,
+  "sha256": "885fe5562c42b1d5719138b26e36983ea618e3a2b751df607b7442234c2f5617",
+  "count": 33129,
+  "huts": 15110,
   "schema_version": 1
  },
  "neighbours": [

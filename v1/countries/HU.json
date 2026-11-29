@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "HU",
  "name": "Hungary",
- "built_at": "2026-11-18T03:01:26Z",
+ "built_at": "2026-11-29T13:39:25Z",
  "buffer_km": 50,
  "bbox": [
   16.094,
@@ -258,11 +258,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/HU.202611180301.sqlite.deflate",
-  "bytes": 2592021,
-  "uncompressed_bytes": 5926912,
-  "sha256": "b4d2e593e3bb8b20d5b18ac21eb3ef80486c776ff4740ac81aea1f50f9e51c9a",
-  "count": 25244,
+  "path": "peaks/HU.202611291339.sqlite.deflate",
+  "bytes": 2759622,
+  "uncompressed_bytes": 6447104,
+  "sha256": "38f8343af027750956b9d6379878336a3cfaccae7f8fcf02dc7de5366750b697",
+  "count": 25331,
+  "huts": 1233,
   "schema_version": 1
  },
  "neighbours": [

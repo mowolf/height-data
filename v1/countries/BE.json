@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "BE",
  "name": "Belgium",
- "built_at": "2026-11-18T02:58:03Z",
+ "built_at": "2026-11-29T11:30:53Z",
  "buffer_km": 50,
  "bbox": [
   2.5218,
@@ -108,11 +108,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/BE.202611180258.sqlite.deflate",
-  "bytes": 398139,
-  "uncompressed_bytes": 942080,
-  "sha256": "f8991b8e26d844ee5aabdb4086166204db527005cee867f1106c6dcef6e7194c",
-  "count": 3765,
+  "path": "peaks/BE.202611291130.sqlite.deflate",
+  "bytes": 533255,
+  "uncompressed_bytes": 1327104,
+  "sha256": "2c9a1550c4bdb1255d142e6ef25e2d1319c7694aabb852d8c00d8cc6a62fb47d",
+  "count": 3762,
+  "huts": 299,
   "schema_version": 1
  },
  "neighbours": [

@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "BA",
  "name": "Bosnia and Herzegovina",
- "built_at": "2026-11-18T02:57:56Z",
+ "built_at": "2026-11-29T11:30:53Z",
  "buffer_km": 50,
  "bbox": [
   15.7161,
@@ -193,11 +193,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/BA.202611180257.sqlite.deflate",
-  "bytes": 2945473,
-  "uncompressed_bytes": 7004160,
-  "sha256": "a016e8432469dcb641a90f2d9b8511dff0652754c4202b925cde72bc1a8b90e3",
-  "count": 28459,
+  "path": "peaks/BA.202611291130.sqlite.deflate",
+  "bytes": 3346769,
+  "uncompressed_bytes": 10141696,
+  "sha256": "a5ed52c9690eae1f2ebed856dc4d8ba85252cc780e48247458ae1473c8eb8282",
+  "count": 28533,
+  "huts": 828,
   "schema_version": 1
  },
  "neighbours": [

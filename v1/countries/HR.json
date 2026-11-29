@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "HR",
  "name": "Croatia",
- "built_at": "2026-11-18T03:01:14Z",
+ "built_at": "2026-11-29T13:33:00Z",
  "buffer_km": 50,
  "bbox": [
   13.5015,
@@ -258,11 +258,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/HR.202611180301.sqlite.deflate",
-  "bytes": 3821891,
-  "uncompressed_bytes": 8818688,
-  "sha256": "83ffef5353964702781529959248224da6d90a302c380f56816e8128ed5f9671",
-  "count": 37979,
+  "path": "peaks/HR.202611291333.sqlite.deflate",
+  "bytes": 4113280,
+  "uncompressed_bytes": 9740288,
+  "sha256": "83b326cbb584fbba522d79c92f0d2efbdc85dfd62e68d93e137266c334627959",
+  "count": 38058,
+  "huts": 1180,
   "schema_version": 1
  },
  "neighbours": [

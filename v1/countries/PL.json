@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "PL",
  "name": "Poland",
- "built_at": "2026-11-18T03:03:31Z",
+ "built_at": "2026-11-29T13:33:27Z",
  "buffer_km": 50,
  "bbox": [
   14.1239,
@@ -468,11 +468,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/PL.202611180303.sqlite.deflate",
-  "bytes": 3816804,
-  "uncompressed_bytes": 8777728,
-  "sha256": "29f14187a9585e5ad1f3a0eb747fc455ff546fefcc825e919b344cdd836b4dd1",
-  "count": 35950,
+  "path": "peaks/PL.202611291333.sqlite.deflate",
+  "bytes": 3987624,
+  "uncompressed_bytes": 9338880,
+  "sha256": "2dfc0113aad157076e7eb562211a7f2dc0bf21016f5a7f7e92c7a33d3cd5eca5",
+  "count": 35985,
+  "huts": 1332,
   "schema_version": 1
  },
  "neighbours": [

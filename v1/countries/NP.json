@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "NP",
  "name": "Nepal",
- "built_at": "2026-11-18T02:56:58Z",
+ "built_at": "2026-11-29T11:30:54Z",
  "buffer_km": 50,
  "bbox": [
   80.0303,
@@ -428,11 +428,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/NP.202611180256.sqlite.deflate",
-  "bytes": 387637,
-  "uncompressed_bytes": 942080,
-  "sha256": "5d6f618ecd7c6f0be94c970e0568857e2e0acec03207f6c868c524bcdb015dae",
+  "path": "peaks/NP.202611291130.sqlite.deflate",
+  "bytes": 988844,
+  "uncompressed_bytes": 2580480,
+  "sha256": "b5fb39d3f2952ba4f4502512df50f6f5a772f9005920e3d6e77b30cc10eb2752",
   "count": 2720,
+  "huts": 5187,
   "schema_version": 1
  },
  "neighbours": [

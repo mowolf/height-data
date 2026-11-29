@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "SK",
  "name": "Slovakia",
- "built_at": "2026-11-18T03:04:47Z",
+ "built_at": "2026-11-29T14:43:39Z",
  "buffer_km": 50,
  "bbox": [
   16.8445,
@@ -208,11 +208,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/SK.202611180304.sqlite.deflate",
-  "bytes": 2477436,
-  "uncompressed_bytes": 5709824,
-  "sha256": "32b04c9354b00929da071f15c06b7cc6331fec3995cd0df2e17a69af1a4ef9b5",
-  "count": 23822,
+  "path": "peaks/SK.202611291443.sqlite.deflate",
+  "bytes": 2610102,
+  "uncompressed_bytes": 6164480,
+  "sha256": "ece27bfd9d3ccb868a4d1cd04dc5281278557078d57c55f8562ae763cb17fab9",
+  "count": 23825,
+  "huts": 941,
   "schema_version": 1
  },
  "neighbours": [

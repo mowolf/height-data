@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "NL",
  "name": "Netherlands",
- "built_at": "2026-11-18T03:03:00Z",
+ "built_at": "2026-11-29T14:42:54Z",
  "buffer_km": 50,
  "bbox": [
   3.3494,
@@ -118,11 +118,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/NL.202611180303.sqlite.deflate",
-  "bytes": 331164,
-  "uncompressed_bytes": 782336,
-  "sha256": "f78cd1ab32871c99246e1a07930217124dc00bcbba380079dc70eafbf36eb1f0",
-  "count": 3071,
+  "path": "peaks/NL.202611291442.sqlite.deflate",
+  "bytes": 459672,
+  "uncompressed_bytes": 1159168,
+  "sha256": "f66c1c78f455d80bc80d45795b42c66142078b84f276c5f2330f4f1173273ba6",
+  "count": 3075,
+  "huts": 239,
   "schema_version": 1
  },
  "neighbours": [
