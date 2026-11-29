@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "JE",
  "name": "Jersey",
- "built_at": "2026-11-18T03:02:12Z",
+ "built_at": "2026-11-29T15:59:48Z",
  "buffer_km": 50,
  "bbox": [
   -2.242,
@@ -37,11 +37,12 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/JE.202611180302.sqlite.deflate",
-  "bytes": 10712,
-  "uncompressed_bytes": 65536,
-  "sha256": "0848b87037710e908c99faf70a83defacb781a366b8483d676cd15d1141a8b20",
+  "path": "peaks/JE.202611291559.sqlite.deflate",
+  "bytes": 14895,
+  "uncompressed_bytes": 118784,
+  "sha256": "aa19d3700deecae5ac39aff8a66ed6d1f15c0f4246cd9ec22d199c82a95c3583",
   "count": 52,
+  "huts": 16,
   "schema_version": 1
  },
  "neighbours": [

@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "AX",
  "name": "Åland",
- "built_at": "2026-11-18T02:57:52Z",
+ "built_at": "2026-11-29T15:59:45Z",
  "buffer_km": 50,
  "bbox": [
   19.5132,
@@ -62,11 +62,12 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/AX.202611180257.sqlite.deflate",
-  "bytes": 88322,
-  "uncompressed_bytes": 245760,
-  "sha256": "fc836cd90ed608a9ac3159bf86ded8ac548f229cf5e7619dc3af67f4d4d6bf1f",
+  "path": "peaks/AX.202611291559.sqlite.deflate",
+  "bytes": 103813,
+  "uncompressed_bytes": 327680,
+  "sha256": "e3eabb8dd346f2b741f819d0913ff1b33eaf48368984a8a66951593477caf3d4",
   "count": 762,
+  "huts": 27,
   "schema_version": 1
  },
  "neighbours": [
