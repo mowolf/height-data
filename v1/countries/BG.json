@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "BG",
  "name": "Bulgaria",
- "built_at": "2026-11-29T12:27:05Z",
+ "built_at": "2026-11-30T13:49:42Z",
  "buffer_km": 50,
  "bbox": [
   22.345,
@@ -318,10 +318,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/BG.202611291227.sqlite.deflate",
+  "path": "peaks/BG.202611301349.sqlite.deflate",
   "bytes": 1930304,
   "uncompressed_bytes": 4771840,
-  "sha256": "bae7574266b76446cfd25068f312dcc751e08ace6b865f16fda668a067cb8a32",
+  "sha256": "c2a5eb6e218ff90ce8d09bd296ad465a4e22bda733947d82bdfba524cb40353c",
   "count": 15204,
   "huts": 783,
   "schema_version": 1

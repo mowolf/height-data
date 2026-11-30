@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "LI",
  "name": "Liechtenstein",
- "built_at": "2026-11-29T13:06:59Z",
+ "built_at": "2026-11-30T16:05:05Z",
  "buffer_km": 50,
  "bbox": [
   9.4759,
@@ -78,11 +78,11 @@
   ]
  },
  "peaks": {
-  "path": "peaks/LI.202611291306.sqlite.deflate",
-  "bytes": 2648749,
-  "uncompressed_bytes": 6688768,
-  "sha256": "b6d90526769518b94c78277e0b3b3dca7108e1e08c2e4c2e5189cf5ca1e03a7d",
-  "count": 13473,
+  "path": "peaks/LI.202611301605.sqlite.deflate",
+  "bytes": 2330902,
+  "uncompressed_bytes": 5591040,
+  "sha256": "6077a1633a5350340951ac12572244b95e8473a2cd2d41f355e677d8ab4aa4ec",
+  "count": 13445,
   "huts": 5307,
   "schema_version": 1
  },

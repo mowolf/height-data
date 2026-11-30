@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "LV",
  "name": "Latvia",
- "built_at": "2026-11-29T13:31:55Z",
+ "built_at": "2026-11-30T13:51:11Z",
  "buffer_km": 50,
  "bbox": [
   20.9686,
@@ -187,10 +187,10 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/LV.202611291331.sqlite.deflate",
-  "bytes": 102822,
-  "uncompressed_bytes": 311296,
-  "sha256": "a90318db97130fa720816bf5762b6d65d0975ab8a980f4c0431bafed3a7a81e4",
+  "path": "peaks/LV.202611301351.sqlite.deflate",
+  "bytes": 100243,
+  "uncompressed_bytes": 303104,
+  "sha256": "bf43eb1fa6d982bffe3484bd84f755accaaa2b3b7adc048e3f6c4373549cdb7c",
   "count": 538,
   "huts": 43,
   "schema_version": 1

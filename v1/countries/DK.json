@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "DK",
  "name": "Denmark",
- "built_at": "2026-11-29T15:59:52Z",
+ "built_at": "2026-11-30T13:49:21Z",
  "buffer_km": 50,
  "bbox": [
   8.094,
@@ -177,10 +177,10 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/DK.202611291559.sqlite.deflate",
-  "bytes": 261070,
-  "uncompressed_bytes": 688128,
-  "sha256": "fe3b90e057ba0d27c55bb562f92974fadd88e07cc89cc1e9790df4796044f30a",
+  "path": "peaks/DK.202611301349.sqlite.deflate",
+  "bytes": 270820,
+  "uncompressed_bytes": 712704,
+  "sha256": "0056ac68cfa6abe320d71daef4f8b43ac868d7bd99c50383cddf8197c3d520a0",
   "count": 2269,
   "huts": 125,
   "schema_version": 1

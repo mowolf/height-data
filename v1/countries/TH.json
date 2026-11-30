@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "TH",
  "name": "Thailand",
- "built_at": "2026-11-29T11:30:54Z",
+ "built_at": "2026-11-30T13:49:33Z",
  "buffer_km": 50,
  "bbox": [
   97.3514,
@@ -773,10 +773,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/TH.202611291130.sqlite.deflate",
-  "bytes": 1390183,
-  "uncompressed_bytes": 4186112,
-  "sha256": "0a1cf67fad32854ea8efbd5657b2b51f300fc149877a5ef1416f27f30687cfde",
+  "path": "peaks/TH.202611301349.sqlite.deflate",
+  "bytes": 1301123,
+  "uncompressed_bytes": 3272704,
+  "sha256": "d26f27332f6f3f7417c9fa64f0d5d010183056cf922983a9dffd06ec1857ad6d",
   "count": 11204,
   "huts": 554,
   "schema_version": 1

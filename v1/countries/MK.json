@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "MK",
  "name": "North Macedonia",
- "built_at": "2026-11-29T15:59:44Z",
+ "built_at": "2026-11-30T14:44:32Z",
  "buffer_km": 50,
  "bbox": [
   20.4442,
@@ -168,10 +168,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/MK.202611291559.sqlite.deflate",
-  "bytes": 1814043,
+  "path": "peaks/MK.202611301444.sqlite.deflate",
+  "bytes": 1814082,
   "uncompressed_bytes": 4460544,
-  "sha256": "9be45742b4acf77667928be42a00878c1de3b78af61596130f2703a439cb8889",
+  "sha256": "ea159e74f4e09e47f1654ade98bbe27302699a49ea82408cbdd25d8b82fcbd39",
   "count": 14100,
   "huts": 744,
   "schema_version": 1

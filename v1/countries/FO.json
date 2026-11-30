@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "FO",
  "name": "Faroe Islands",
- "built_at": "2026-11-29T13:10:08Z",
+ "built_at": "2026-11-30T13:51:01Z",
  "buffer_km": 50,
  "bbox": [
   -7.6442,
@@ -37,10 +37,10 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/FO.202611291310.sqlite.deflate",
-  "bytes": 62310,
+  "path": "peaks/FO.202611301351.sqlite.deflate",
+  "bytes": 62311,
   "uncompressed_bytes": 233472,
-  "sha256": "dc6785640606ede3d19dc4ba6bf6dfec00485e75167fc1701436cd6b85d4845e",
+  "sha256": "450e7bba8beb4a6d01eefeddba5363aef9ad26021e1d767f60344d62fdab6d46",
   "count": 426,
   "huts": 1,
   "schema_version": 1

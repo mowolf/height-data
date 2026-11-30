@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "FI",
  "name": "Finland",
- "built_at": "2026-11-29T12:43:45Z",
+ "built_at": "2026-11-30T13:49:59Z",
  "buffer_km": 50,
  "bbox": [
   20.6232,
@@ -688,10 +688,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/FI.202611291243.sqlite.deflate",
+  "path": "peaks/FI.202611301349.sqlite.deflate",
   "bytes": 1247874,
   "uncompressed_bytes": 3067904,
-  "sha256": "8711dbaabf8c39367a01016dd3ec6b8827798e96a62e5cc3b29d29e8ae99443e",
+  "sha256": "0a1db8d74c1f6c8082312c2a23b8f973f3dcf273a16ea409770351a3cd68536e",
   "count": 10653,
   "huts": 1352,
   "schema_version": 1

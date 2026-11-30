@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "ES",
  "name": "Spain",
- "built_at": "2026-11-29T13:03:37Z",
+ "built_at": "2026-11-30T16:01:05Z",
  "buffer_km": 50,
  "bbox": [
   -9.292,
@@ -868,12 +868,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/ES.202611291303.sqlite.deflate",
-  "bytes": 6875926,
-  "uncompressed_bytes": 16543744,
-  "sha256": "bd85ede17d42285774896fcebdb38044d3e59b1b833d1619884f6d1db4eb4cf8",
-  "count": 53414,
-  "huts": 5367,
+  "path": "peaks/ES.202611301601.sqlite.deflate",
+  "bytes": 6873253,
+  "uncompressed_bytes": 16547840,
+  "sha256": "6539ea9899a2f42c2b4ba1d16b31af0d81917265a6cee01f7dfbf4d5613602d2",
+  "count": 53417,
+  "huts": 5368,
   "schema_version": 1
  },
  "neighbours": [

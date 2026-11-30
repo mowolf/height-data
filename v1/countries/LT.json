@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "LT",
  "name": "Lithuania",
- "built_at": "2026-11-29T14:01:53Z",
+ "built_at": "2026-11-30T17:27:27Z",
  "buffer_km": 50,
  "bbox": [
   20.9246,
@@ -162,10 +162,10 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/LT.202611291401.sqlite.deflate",
-  "bytes": 136301,
+  "path": "peaks/LT.202611301727.sqlite.deflate",
+  "bytes": 136302,
   "uncompressed_bytes": 393216,
-  "sha256": "d135a0edc999b24befb9f6b1a2ec2be518b152ef8f58af616344ef6c14d4f3db",
+  "sha256": "9ab2040b4ede421e9740ca6fae657447c3453b606d77a09d350563351fb5da35",
   "count": 742,
   "huts": 24,
   "schema_version": 1

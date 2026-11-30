@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "SE",
  "name": "Sweden",
- "built_at": "2026-11-29T15:59:32Z",
+ "built_at": "2026-11-30T14:57:39Z",
  "buffer_km": 50,
  "bbox": [
   11.1082,
@@ -948,10 +948,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/SE.202611291559.sqlite.deflate",
-  "bytes": 2791469,
-  "uncompressed_bytes": 6746112,
-  "sha256": "b6877ae68e0ccf6d31b80c8a94bb624f10e1707171d07fe6e21b38892e74f6ec",
+  "path": "peaks/SE.202611301457.sqlite.deflate",
+  "bytes": 2840241,
+  "uncompressed_bytes": 6877184,
+  "sha256": "72c15938f28109e2c9a1847d7efc2d91ca851a659bbf69576622745075cdc4de",
   "count": 27035,
   "huts": 1541,
   "schema_version": 1

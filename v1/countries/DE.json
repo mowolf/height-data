@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "DE",
  "name": "Germany",
- "built_at": "2026-11-29T15:02:37Z",
+ "built_at": "2026-11-30T13:53:13Z",
  "buffer_km": 50,
  "bbox": [
   5.8525,
@@ -568,10 +568,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/DE.202611291502.sqlite.deflate",
+  "path": "peaks/DE.202611301353.sqlite.deflate",
   "bytes": 9593081,
   "uncompressed_bytes": 22908928,
-  "sha256": "b64b36164178c245b4ed7d9766f07c106acadc896f2533655c2feead6535b2a7",
+  "sha256": "719fe302fd7168a0cef6108678dc7e37086b15f9a995dc513f7e49bc075cee44",
   "count": 70195,
   "huts": 12491,
   "schema_version": 1

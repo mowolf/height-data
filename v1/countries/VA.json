@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "VA",
  "name": "Vatican City",
- "built_at": "2026-11-29T13:49:01Z",
+ "built_at": "2026-11-30T13:57:03Z",
  "buffer_km": 50,
  "bbox": [
   12.4527,
@@ -73,10 +73,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/VA.202611291349.sqlite.deflate",
+  "path": "peaks/VA.202611301357.sqlite.deflate",
   "bytes": 551116,
   "uncompressed_bytes": 1384448,
-  "sha256": "25fb2a30508e65088ae67fafd8cf7bbaf4f3caa62886e070ac62796373303994",
+  "sha256": "1a938344b407e0f5b53b0241bacb8ceb045603707e325e2b34105d51f605b95c",
   "count": 4677,
   "huts": 512,
   "schema_version": 1

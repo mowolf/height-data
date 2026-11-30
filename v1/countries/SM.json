@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "SM",
  "name": "San Marino",
- "built_at": "2026-11-29T15:01:09Z",
+ "built_at": "2026-11-30T13:54:08Z",
  "buffer_km": 50,
  "bbox": [
   12.3856,
@@ -68,10 +68,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/SM.202611291501.sqlite.deflate",
-  "bytes": 439940,
+  "path": "peaks/SM.202611301354.sqlite.deflate",
+  "bytes": 439941,
   "uncompressed_bytes": 1282048,
-  "sha256": "b25cd9fe68e057fc3082fb6f85c30f6bf5a841bf01eb733ec1e1709799fef80d",
+  "sha256": "b29a92da6597f8a5ac746482478f6815ee220d1b5068c536d9d9a92177b72e01",
   "count": 3611,
   "huts": 295,
   "schema_version": 1

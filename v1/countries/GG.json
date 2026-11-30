@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "GG",
  "name": "Guernsey",
- "built_at": "2026-11-29T15:37:27Z",
+ "built_at": "2026-11-30T13:58:11Z",
  "buffer_km": 50,
  "bbox": [
   -2.6735,
@@ -42,10 +42,10 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/GG.202611291537.sqlite.deflate",
+  "path": "peaks/GG.202611301358.sqlite.deflate",
   "bytes": 62499,
   "uncompressed_bytes": 229376,
-  "sha256": "cbecea8765e49badff99399e99231c67098860498613a64ec85b37962e3f48e8",
+  "sha256": "f6c63747ee211909fe990b177fd74e7fa75e65824995a5c95b6456bc132915a9",
   "count": 370,
   "huts": 16,
   "schema_version": 1

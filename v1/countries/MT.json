@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "MT",
  "name": "Malta",
- "built_at": "2026-11-29T13:38:23Z",
+ "built_at": "2026-11-30T16:47:43Z",
  "buffer_km": 50,
  "bbox": [
   14.1836,
@@ -32,10 +32,10 @@
   "30": []
  },
  "peaks": {
-  "path": "peaks/MT.202611291338.sqlite.deflate",
-  "bytes": 28329,
+  "path": "peaks/MT.202611301647.sqlite.deflate",
+  "bytes": 27468,
   "uncompressed_bytes": 139264,
-  "sha256": "cf096683789955fa01be718ce3b1e7d03b255c8a035a60f57a4400b8ff6e31dc",
+  "sha256": "8bb42822c90730bfef4718200685ffdfe414015a45271165557075ccbb164e5d",
   "count": 152,
   "huts": 15,
   "schema_version": 1
