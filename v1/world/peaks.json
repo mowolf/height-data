@@ -1,0 +1,14 @@
+{
+  "built_at": "2026-12-01T16:03:56Z",
+  "format": "PKW2",
+  "peaks": 1019532,
+  "sources": {
+    "osm": 1127287,
+    "geonames": 476968
+  },
+  "file": "WorldPeaks.bin.gz",
+  "bytes": 22390203,
+  "uncompressed_bytes": 57217556,
+  "sha256": "cffdeaf1b38bdc8d4cf88ae4283bd67cf26906a047dcf0e53bc9f3e9d3938c2f",
+  "seconds": 134
+}
