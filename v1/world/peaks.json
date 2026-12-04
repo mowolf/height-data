@@ -1,14 +1,14 @@
 {
-  "built_at": "2026-12-01T16:03:56Z",
+  "built_at": "2026-12-04T06:39:51Z",
   "format": "PKW2",
-  "peaks": 1019532,
+  "peaks": 1019927,
   "sources": {
-    "osm": 1127287,
-    "geonames": 476968
+    "osm": 1128260,
+    "geonames": 476993
   },
   "file": "WorldPeaks.bin.gz",
-  "bytes": 22390203,
-  "uncompressed_bytes": 57217556,
-  "sha256": "cffdeaf1b38bdc8d4cf88ae4283bd67cf26906a047dcf0e53bc9f3e9d3938c2f",
-  "seconds": 134
+  "bytes": 22401140,
+  "uncompressed_bytes": 57245951,
+  "sha256": "7343e05b958394419a8f006486765784a0a995b6f57d71bbc3e041fc36b877ac",
+  "seconds": 115
 }
