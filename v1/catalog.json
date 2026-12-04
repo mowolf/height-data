@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T07:19:38Z",
+ "generated_at": "2026-12-04T16:07:03Z",
  "attribution": [
   {
    "name": "Copernicus DEM",
@@ -9,7 +9,7 @@
   },
   {
    "name": "OpenStreetMap",
-   "text": "© OpenStreetMap contributors, ODbL 1.0 (peaks, huts)",
+   "text": "© OpenStreetMap contributors, ODbL 1.0 (peaks, huts, rivers)",
    "url": "https://www.openstreetmap.org/copyright"
   },
   {
@@ -338,10 +338,10 @@
     55.0653
    ],
    "manifest": "countries/DE.json",
-   "built_at": "2026-12-03T02:50:20Z",
+   "built_at": "2026-12-04T12:31:53Z",
    "bytes": {
-    "90": 72335350,
-    "30": 166464104,
+    "90": 90162995,
+    "30": 184291749,
     "landcover": 30743118
    },
    "tiles": {

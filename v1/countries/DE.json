@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "DE",
  "name": "Germany",
- "built_at": "2026-12-03T02:50:20Z",
+ "built_at": "2026-12-04T12:31:53Z",
  "buffer_km": 50,
  "bbox": [
   5.8525,
@@ -1124,12 +1124,13 @@
   ]
  },
  "peaks": {
-  "path": "peaks/DE.202612030250.sqlite.deflate",
-  "bytes": 10512573,
-  "uncompressed_bytes": 25444352,
-  "sha256": "99076817475b3dab1cd353617dd2b41299904608c073ea3efe7c56397c4baee6",
+  "path": "peaks/DE.202612041231.sqlite.deflate",
+  "bytes": 28340218,
+  "uncompressed_bytes": 45752320,
+  "sha256": "ffb27bfa8c2cf4b6abf64ffa430350acc75515021cc20474e96051ab59eebd16",
   "count": 70173,
   "huts": 12492,
+  "waterway_tiles": 88,
   "schema_version": 1
  },
  "neighbours": [
