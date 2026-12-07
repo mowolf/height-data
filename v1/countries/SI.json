@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "SI",
  "name": "Slovenia",
- "built_at": "2026-11-30T16:47:58Z",
+ "built_at": "2026-12-07T18:13:24Z",
  "buffer_km": 50,
  "bbox": [
   13.3653,
@@ -167,13 +167,170 @@
    }
   ]
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N47E014",
+    "bytes": 142379,
+    "sha256": "10a15887fcff0f0f80b95587beef17859188f5a936ebf257c4d6407fa376b06c"
+   },
+   {
+    "name": "N47E015",
+    "bytes": 154717,
+    "sha256": "6a7e4a7d07c918d2aec6bafe6d6aec32bbcd121a90a11dda735b4bef813b05e9"
+   },
+   {
+    "name": "N47E016",
+    "bytes": 181766,
+    "sha256": "222d49bc8cc342bd4bd62acc9454f2f95e9b6203d170eee7ef244bc0392c2876"
+   },
+   {
+    "name": "N46E012",
+    "bytes": 174520,
+    "sha256": "95a21092d6d12d781e31b27753f0084033320acdc2b6499a2baa067cbca834c6"
+   },
+   {
+    "name": "N46E013",
+    "bytes": 156814,
+    "sha256": "c90d6ff853fa226c35a1aa70d096b4524d589591db647c50b08ea558737881af"
+   },
+   {
+    "name": "N46E014",
+    "bytes": 162483,
+    "sha256": "13561711fa8269d226032873deb5093bdf6ef325222e343bce33ae3a3f0db5ca"
+   },
+   {
+    "name": "N46E015",
+    "bytes": 204346,
+    "sha256": "7819b290a49789ae1157972c82b3b6c49283fbe0640bf7d496f789bf1a66b3e4"
+   },
+   {
+    "name": "N46E016",
+    "bytes": 203100,
+    "sha256": "0eb7fd0e742e00b5e59a590c20b5cbd489c155b654ec39a9c7d29e395dec849c"
+   },
+   {
+    "name": "N46E017",
+    "bytes": 186317,
+    "sha256": "afcab8bec5816e822b0190d8b192e7f645d249dcbed9819407e9dfb3494b0e49"
+   },
+   {
+    "name": "N45E012",
+    "bytes": 170847,
+    "sha256": "41f08b0ceef602af2bb749881e0b0e6f0a9c3e1730cd592ae105fc041a26c1c2"
+   },
+   {
+    "name": "N45E013",
+    "bytes": 126653,
+    "sha256": "0ad9b749530a601119530d7ca7b5c445ece56c0fdb06de1664910286de839509"
+   },
+   {
+    "name": "N45E014",
+    "bytes": 97771,
+    "sha256": "ee38efc8a31c51449a5e2126b8b06907876ffe633d4335842fa7bcd6d6cd69d5"
+   },
+   {
+    "name": "N45E015",
+    "bytes": 154316,
+    "sha256": "e06fb8ee82b496659db6c5133ccbe7920f6ed9777b83aa3cec8f4283cbdeb501"
+   },
+   {
+    "name": "N45E016",
+    "bytes": 183631,
+    "sha256": "37595d2bc67fb09f196d9280a36846a0db5e59e595f684f5f9ea41e41a74853f"
+   },
+   {
+    "name": "N44E013",
+    "bytes": 17539,
+    "sha256": "fe9126add964e3aa5a465b59459bd5f345dc103bdd5e697f772e406c9fc5ca6c"
+   },
+   {
+    "name": "N44E014",
+    "bytes": 43466,
+    "sha256": "b4906eb8a453d24f18daabd397303ff63667c132ccc49e942fad49d2fed1b062"
+   },
+   {
+    "name": "N44E015",
+    "bytes": 151588,
+    "sha256": "79fe424976a56db3957174c0410457fffadb007100705c360e4b4e5dcec343b3"
+   }
+  ],
+  "30": [
+   {
+    "name": "N47E014",
+    "bytes": 678943,
+    "sha256": "70dd3e0962127a6757cd96ac48618992773bfa5f35d20137f346cc9097bd80c7"
+   },
+   {
+    "name": "N47E015",
+    "bytes": 729024,
+    "sha256": "90073495a66709bcbdf622d3256e822c6ed6e6f1d6b30345dbcb735d6e3571ee"
+   },
+   {
+    "name": "N47E016",
+    "bytes": 809438,
+    "sha256": "e030e0e1114f7e8a002049e315d8a98033455d6ad2a0b83f98699c3dac5a79ed"
+   },
+   {
+    "name": "N46E012",
+    "bytes": 865846,
+    "sha256": "1731246b828f5660c26e4cf9b3fc9f2a9842ee14e6d3466d42c1a67cb7db8fa5"
+   },
+   {
+    "name": "N46E013",
+    "bytes": 764000,
+    "sha256": "945bd646c9c9be4d136e032060629be1a022e57fb7705662442e88e5d7305e08"
+   },
+   {
+    "name": "N46E014",
+    "bytes": 750319,
+    "sha256": "993fccb9c3895476511ce5905ebc1ad113a9d0bd156854c2f691b167289c9842"
+   },
+   {
+    "name": "N46E015",
+    "bytes": 947734,
+    "sha256": "15021643215c9810ddc009ab9bca0f87a4dadbceec4ad36aaa742b1b8081d458"
+   },
+   {
+    "name": "N45E012",
+    "bytes": 824561,
+    "sha256": "9cc495eff87b2d46ba484d2d388b69f27ec5103423eba1ad7a664dac304025ec"
+   },
+   {
+    "name": "N45E013",
+    "bytes": 604895,
+    "sha256": "1373b6ba7c5dd9bf20beac6bdb4ea563db057d5084e824588abbef1ffe2076b2"
+   },
+   {
+    "name": "N45E014",
+    "bytes": 470904,
+    "sha256": "4fcb01f9e244582fa3126c3fb62a8d5e469d90dbf82ae80e7fa34005635ef357"
+   },
+   {
+    "name": "N45E015",
+    "bytes": 728825,
+    "sha256": "70035ef8d0063c364e067ce1e0e91562824493baa2a3e69184228e9b0637c9a7"
+   },
+   {
+    "name": "N44E014",
+    "bytes": 195991,
+    "sha256": "9990a9cc91da464936f6ae6c266693ce5ec706709e302624b37f3d34336b02a7"
+   },
+   {
+    "name": "N44E015",
+    "bytes": 742883,
+    "sha256": "301465b84419eb1d87137fb2912fcb51bb21fe325d7833ccab87c1a0f380fd96"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/SI.202611301647.sqlite.deflate",
-  "bytes": 3670609,
-  "uncompressed_bytes": 8687616,
-  "sha256": "3ad71564f316f48113fba1ffacff7be08e78a5d5d2267187c845757d2a105be3",
+  "path": "peaks/SI.202612071813.sqlite.deflate",
+  "bytes": 7371524,
+  "uncompressed_bytes": 13103104,
+  "sha256": "be2c41440956078fdf5755cd6da1bb4d5d88685227b9a4f9546a2560e57f38f7",
   "count": 32876,
   "huts": 2889,
+  "waterway_tiles": 17,
   "schema_version": 1
  },
  "neighbours": [

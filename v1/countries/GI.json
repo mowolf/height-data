@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "GI",
  "name": "Gibraltar",
- "built_at": "2026-11-30T13:49:59Z",
+ "built_at": "2026-12-07T15:39:58Z",
  "buffer_km": 50,
  "bbox": [
   -5.3584,
@@ -57,13 +57,60 @@
    }
   ]
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N36W006",
+    "bytes": 194564,
+    "sha256": "e14f1d8fc34ff90b3696fb96504a61e2da4ac90825c37ca01fc4dc100bc8f218"
+   },
+   {
+    "name": "N36W005",
+    "bytes": 116152,
+    "sha256": "d3d03e0d5356ec43160d8e3fd000a6d817ca7a484ea67490acbc89c41058420c"
+   },
+   {
+    "name": "N35W006",
+    "bytes": 183376,
+    "sha256": "05459f42d293739a681e2764428566655369e6571134f022f6333eb03c2c5b64"
+   },
+   {
+    "name": "N35W005",
+    "bytes": 59468,
+    "sha256": "22a7528b194d28f5175ed66f55450e6d0211e52f5e1ebbc547708e14726ad769"
+   }
+  ],
+  "30": [
+   {
+    "name": "N36W006",
+    "bytes": 964711,
+    "sha256": "a2194406cd752af0492c149188017ede8800faac36f3a7f7924c73bdbab9f488"
+   },
+   {
+    "name": "N36W005",
+    "bytes": 589711,
+    "sha256": "a32d6c336fa75fca40a5aa112dc84fa7e50af68469359bb6c44e8423b235839a"
+   },
+   {
+    "name": "N35W006",
+    "bytes": 944670,
+    "sha256": "cdda69b37339fd57324dc0a04989858aff3cd1fae2fdae3c4d307ec65a7bc0e2"
+   },
+   {
+    "name": "N35W005",
+    "bytes": 300509,
+    "sha256": "a168e53735d84c229664eba9d1ac3fe9748518eee43ff0593bce10dc137d9793"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/GI.202611301349.sqlite.deflate",
-  "bytes": 168309,
-  "uncompressed_bytes": 466944,
-  "sha256": "94c015460665b333446057a594935a6a817cf8b01ff8eaa3e7c024a126d99efb",
+  "path": "peaks/GI.202612071539.sqlite.deflate",
+  "bytes": 492460,
+  "uncompressed_bytes": 839680,
+  "sha256": "410e824416ed8d8ad915396491bff6eb8e6dfa4238c58ef71d44652b68e43168",
   "count": 1336,
   "huts": 58,
+  "waterway_tiles": 4,
   "schema_version": 1
  },
  "neighbours": [

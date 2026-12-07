@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "MT",
  "name": "Malta",
- "built_at": "2026-11-30T16:47:43Z",
+ "built_at": "2026-12-07T18:12:51Z",
  "buffer_km": 50,
  "bbox": [
   14.1836,
@@ -31,13 +31,33 @@
   ],
   "30": []
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N36E014",
+    "bytes": 54314,
+    "sha256": "7b33259c98dc59dd76010543429c9c2bc6949317a3ebf02f2d0f3711aa91938c"
+   },
+   {
+    "name": "N36E015",
+    "bytes": 21914,
+    "sha256": "aacbf505b0f3a7c1cf8bb6700be9f666818a65fda15fb56173e33f296587ec9c"
+   },
+   {
+    "name": "N35E014",
+    "bytes": 12529,
+    "sha256": "d2baa22dee651098bd82a3f79489b1d84a5824cd0e699e5d9765cdf7cf9dea60"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/MT.202611301647.sqlite.deflate",
-  "bytes": 27468,
-  "uncompressed_bytes": 139264,
-  "sha256": "8bb42822c90730bfef4718200685ffdfe414015a45271165557075ccbb164e5d",
+  "path": "peaks/MT.202612071812.sqlite.deflate",
+  "bytes": 87742,
+  "uncompressed_bytes": 212992,
+  "sha256": "dc3a2b9d2ca71da15f49fcd9268cf60ae3d18acdf75a59b3e9e3d14f6b5ab3ad",
   "count": 152,
   "huts": 15,
+  "waterway_tiles": 3,
   "schema_version": 1
  },
  "neighbours": [

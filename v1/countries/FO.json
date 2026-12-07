@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "FO",
  "name": "Faroe Islands",
- "built_at": "2026-11-30T13:51:01Z",
+ "built_at": "2026-12-07T18:17:41Z",
  "buffer_km": 50,
  "bbox": [
   -7.6442,
@@ -36,13 +36,38 @@
   ],
   "30": []
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N62W008",
+    "bytes": 6156,
+    "sha256": "5489f658dd6b9cc3a6399db32ef8e7a9fe23761928a156faa28b989e6375a7ab"
+   },
+   {
+    "name": "N62W007",
+    "bytes": 10784,
+    "sha256": "3a2774c2b8344e37613f623876645b5f81c0514faa73de4fd934582579243acd"
+   },
+   {
+    "name": "N61W008",
+    "bytes": 2734,
+    "sha256": "27c58719dedaa72816f14d0fe0ec391bfaaccfaa4b80ccad35cdc90596dd2b75"
+   },
+   {
+    "name": "N61W007",
+    "bytes": 6801,
+    "sha256": "0df5cfae6146e8950775fd50c3e9f144157081b6dabc2337a24d8ee68c3666bb"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/FO.202611301351.sqlite.deflate",
-  "bytes": 62311,
-  "uncompressed_bytes": 233472,
-  "sha256": "450e7bba8beb4a6d01eefeddba5363aef9ad26021e1d767f60344d62fdab6d46",
+  "path": "peaks/FO.202612071817.sqlite.deflate",
+  "bytes": 209747,
+  "uncompressed_bytes": 405504,
+  "sha256": "cfa5a435c31071f9fea32de7c3ab29483ae13dc1a545d162bf4614df525d2a87",
   "count": 426,
   "huts": 1,
+  "waterway_tiles": 4,
   "schema_version": 1
  },
  "neighbours": []

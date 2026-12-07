@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "LI",
  "name": "Liechtenstein",
- "built_at": "2026-11-30T16:05:05Z",
+ "built_at": "2026-12-07T16:41:45Z",
  "buffer_km": 50,
  "bbox": [
   9.4759,
@@ -77,13 +77,80 @@
    }
   ]
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N47E008",
+    "bytes": 221667,
+    "sha256": "e09815ad5c85719e82bd5c8fe12fd705c2464a9034f4a1b5a33dc1b57448eb41"
+   },
+   {
+    "name": "N47E009",
+    "bytes": 205476,
+    "sha256": "4760bea70f3b65488a4b4cefb6332511368e7a739cd1b7e18702413f304b3482"
+   },
+   {
+    "name": "N47E010",
+    "bytes": 177181,
+    "sha256": "a8b4a8574f4c9bd432a2e2063f1609403b6264bb2145ba625bc8182d7ba47f2b"
+   },
+   {
+    "name": "N46E008",
+    "bytes": 178535,
+    "sha256": "03049eec55a688147f426d4222bc67c148d3c1f9cafe0a47730219e0be0a9760"
+   },
+   {
+    "name": "N46E009",
+    "bytes": 176639,
+    "sha256": "6ad396b78e463af1c94d345e8ba6c5dcbf2ff59177b35ea0ed8aa8394d9783ff"
+   },
+   {
+    "name": "N46E010",
+    "bytes": 198657,
+    "sha256": "0e7e1c0c696d1a570e28de3afcf564731409c0340e89313fe5381f3238f69d6b"
+   }
+  ],
+  "30": [
+   {
+    "name": "N47E008",
+    "bytes": 1005269,
+    "sha256": "ffbf2c193ba77c3507d204c1fc70896f8295bbc5008d8f10d99751a2ebd6280f"
+   },
+   {
+    "name": "N47E009",
+    "bytes": 935786,
+    "sha256": "77a5f4fdc01f357e8bd5ab19f2d01e4e905d0fc9ccc5e90bd11d915b6c2b17c8"
+   },
+   {
+    "name": "N47E010",
+    "bytes": 830236,
+    "sha256": "dc27381dcacef1cb74b4978b506cb226f5ca3cf66d97205e7c02e9e1ecb8baaa"
+   },
+   {
+    "name": "N46E008",
+    "bytes": 880713,
+    "sha256": "44c837148774b50b23d8de6a13e9ab84f2c766adff536b2a919dcb169cfd8d61"
+   },
+   {
+    "name": "N46E009",
+    "bytes": 878495,
+    "sha256": "ab550e7b2a9ca42e605a648e3e50c6d5c48e500c6e593278bf92cd9c65c22e2b"
+   },
+   {
+    "name": "N46E010",
+    "bytes": 979000,
+    "sha256": "7e06acb03a9c2e3c32ae795768e83236d23cd9b3f6ef3d0ff2273f2bed6190d0"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/LI.202611301605.sqlite.deflate",
-  "bytes": 2330902,
-  "uncompressed_bytes": 5591040,
-  "sha256": "6077a1633a5350340951ac12572244b95e8473a2cd2d41f355e677d8ab4aa4ec",
+  "path": "peaks/LI.202612071641.sqlite.deflate",
+  "bytes": 5632590,
+  "uncompressed_bytes": 10063872,
+  "sha256": "32ac2bdab70e0605748d47b5a48188865af8093357b644909bf49de2f177de7a",
   "count": 13445,
   "huts": 5307,
+  "waterway_tiles": 6,
   "schema_version": 1
  },
  "neighbours": [

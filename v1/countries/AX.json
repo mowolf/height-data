@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "AX",
  "name": "Åland",
- "built_at": "2026-11-30T13:49:06Z",
+ "built_at": "2026-12-07T13:36:34Z",
  "buffer_km": 50,
  "bbox": [
   19.5132,
@@ -61,13 +61,63 @@
   ],
   "30": []
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N60E018",
+    "bytes": 35249,
+    "sha256": "dad31426815c215f62d9a9fc68ee8c38e2ce722d12c765198363e389e89b2a0d"
+   },
+   {
+    "name": "N60E019",
+    "bytes": 21766,
+    "sha256": "af41285d59c330fbc3da944405fff27963fd54ec4141bdd028028c983841cf99"
+   },
+   {
+    "name": "N60E020",
+    "bytes": 29879,
+    "sha256": "972de0906655e74e4497b21f3f3f8e4eb432ed0c7f1f60057af70bfd9ed714b1"
+   },
+   {
+    "name": "N60E021",
+    "bytes": 73014,
+    "sha256": "2c2ab012e5c9db4efd3750409c2f36c2fbd9cd74f20efd83dc013f447a6f1375"
+   },
+   {
+    "name": "N60E022",
+    "bytes": 95202,
+    "sha256": "308b948e140f7446014e0ff92cb140ea309122a6dfccb40482bea3b3ef6ac6f6"
+   },
+   {
+    "name": "N59E018",
+    "bytes": 102159,
+    "sha256": "0c31f9fb34abd92c4d57487dfeeac3285fef8864dcfff608fe3d6dd0d11852ac"
+   },
+   {
+    "name": "N59E019",
+    "bytes": 11263,
+    "sha256": "aa48462b4a637003d8ddc18487c43faa30350a8aaa4d1883fdbef53ad0427327"
+   },
+   {
+    "name": "N59E020",
+    "bytes": 8016,
+    "sha256": "eb3f8474ee11519e411ae8bf125187c3eb5a7bbf2234c0c2f081a358da1e80f3"
+   },
+   {
+    "name": "N59E021",
+    "bytes": 8652,
+    "sha256": "b8b20af036ca60e49e0d6204f0e7c63bbcf94d1ed6baf857a3bc828a027bf96f"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/AX.202611301349.sqlite.deflate",
-  "bytes": 103813,
-  "uncompressed_bytes": 327680,
-  "sha256": "02da30d3d02d9356aa48e0c5b334d90a62e96a7072b54a3763b055fe3ff20379",
-  "count": 762,
+  "path": "peaks/AX.202612071336.sqlite.deflate",
+  "bytes": 241786,
+  "uncompressed_bytes": 487424,
+  "sha256": "c69cbe393ca2bbe73c66d09c4b27612723c9f46a4dde2fc5de909fd835bc7154",
+  "count": 763,
   "huts": 27,
+  "waterway_tiles": 9,
   "schema_version": 1
  },
  "neighbours": [

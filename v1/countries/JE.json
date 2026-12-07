@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "JE",
  "name": "Jersey",
- "built_at": "2026-11-30T14:07:13Z",
+ "built_at": "2026-12-07T16:20:32Z",
  "buffer_km": 50,
  "bbox": [
   -2.242,
@@ -36,13 +36,38 @@
   ],
   "30": []
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N49W003",
+    "bytes": 16266,
+    "sha256": "f7d8056aa0c0cff54d8a605e4a431a96ec7222aeabadb713f7f6b6d9305a7221"
+   },
+   {
+    "name": "N49W002",
+    "bytes": 122115,
+    "sha256": "5c3718d5f3dcd654b2d9cea514a2d40a5fecf7f9e543e62885b15f9095c2c760"
+   },
+   {
+    "name": "N48W003",
+    "bytes": 170466,
+    "sha256": "e682a2431cd7db19b84da6213a7ecd9057fd54d92cfc6151f0846a62d33f9bee"
+   },
+   {
+    "name": "N48W002",
+    "bytes": 232327,
+    "sha256": "688b2c821f3f9e586d38c0f4d4d4a61ea7638d6041b8e18ebd932b56f79b5e7f"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/JE.202611301407.sqlite.deflate",
-  "bytes": 18082,
-  "uncompressed_bytes": 126976,
-  "sha256": "f7ed979f3daf99a3e3a1ed424a8b901c6152d17b988e4a7b1da88fa7479f6619",
+  "path": "peaks/JE.202612071620.sqlite.deflate",
+  "bytes": 382209,
+  "uncompressed_bytes": 536576,
+  "sha256": "d52971d5f83a9e5c9da44fcec6bfbb3000c1fbe73f25e8c7a115bc278544692e",
   "count": 52,
   "huts": 16,
+  "waterway_tiles": 4,
   "schema_version": 1
  },
  "neighbours": [

@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "IE",
  "name": "Ireland",
- "built_at": "2026-11-30T13:51:02Z",
+ "built_at": "2026-12-07T18:17:55Z",
  "buffer_km": 50,
  "bbox": [
   -10.4782,
@@ -157,13 +157,160 @@
    }
   ]
  },
+ "landcover": {
+  "90": [
+   {
+    "name": "N55W009",
+    "bytes": 7463,
+    "sha256": "2f879ce3f1f8665b28c2294c4d948575164be7a560b29c2077db45567eefe8d0"
+   },
+   {
+    "name": "N55W008",
+    "bytes": 28373,
+    "sha256": "80bc0f1443df61d9e8af3a6a0fc800de152e23209cdfa72e9569fcaa7a15c61c"
+   },
+   {
+    "name": "N55W007",
+    "bytes": 31076,
+    "sha256": "39445b56990ce16bbfe0a01d54eedfaf1162900aae4ad71585558bfc0a8637f1"
+   },
+   {
+    "name": "N54W011",
+    "bytes": 4507,
+    "sha256": "eedad9fc5850f6d1118af03e43874f5e7da7dea898cfb484d194a5d91325f730"
+   },
+   {
+    "name": "N54W010",
+    "bytes": 26322,
+    "sha256": "03e5807238096b94d1eba8206f4da9d8fc912b260573e258927c7ac80f025f82"
+   },
+   {
+    "name": "N54W009",
+    "bytes": 60676,
+    "sha256": "da76f83ee4471577d776ad92f1851e6742d09a380e5a98909b75a698d4b28c59"
+   },
+   {
+    "name": "N54W008",
+    "bytes": 93001,
+    "sha256": "46a8f521bc905d199e8f568160a239a42eecd80bdbdae8b178f249614d73b432"
+   },
+   {
+    "name": "N54W007",
+    "bytes": 92914,
+    "sha256": "662c7020948c9277442059b0f08c110c00a9b808ea8fdc5b8ff15ec4973e5aea"
+   },
+   {
+    "name": "N54W006",
+    "bytes": 45343,
+    "sha256": "db0745799876602f455afb09349cb700fb132ee8b7b61d8c8aff70cc75445621"
+   },
+   {
+    "name": "N53W011",
+    "bytes": 9104,
+    "sha256": "e78e18acfeaec588083893016f5faf2e566e7a98c0c77b9c7a00eee2d4747d17"
+   },
+   {
+    "name": "N53W010",
+    "bytes": 63563,
+    "sha256": "cfca154c97d706fcae7cc44b7fe9138183a77a8ceb497b8c38839e8d24409474"
+   },
+   {
+    "name": "N53W009",
+    "bytes": 82893,
+    "sha256": "4c38e04655ecda835a8a952a8abf51da9d72a706a93a9052f9786e70eb79dc73"
+   },
+   {
+    "name": "N53W008",
+    "bytes": 102367,
+    "sha256": "3489b0ac87faf64800b11b065bcd4b125fba100b1625010b05d90592c8f7a533"
+   },
+   {
+    "name": "N53W007",
+    "bytes": 110588,
+    "sha256": "f85262bd9a1b9d76ff749fc7f290ffe3f005396f7d8ea890d04cc5b9e13b80b8"
+   },
+   {
+    "name": "N53W006",
+    "bytes": 3503,
+    "sha256": "a716c952e03a5098521fe38cc5338f1b288288abdda704fdacf08744d0678018"
+   },
+   {
+    "name": "N52W011",
+    "bytes": 9416,
+    "sha256": "205985178b5cf79d23b7631808a4497a0fa971af203008af0fc0d080820d66d0"
+   },
+   {
+    "name": "N52W010",
+    "bytes": 66598,
+    "sha256": "d1dc609b9290c43ce32c1ba99a5f115ac6b7419ea1f698feaf4704e2741e83b6"
+   },
+   {
+    "name": "N52W009",
+    "bytes": 95323,
+    "sha256": "5c724a76cdd7c7269b95854e04eecc342e4fde9a80cf3cf53a0cab9a1a8409c7"
+   },
+   {
+    "name": "N52W008",
+    "bytes": 96071,
+    "sha256": "1caeb4589471aa8e1e2f976b206f9d98e432861ef7f5bf8fcfaa1b210f047210"
+   },
+   {
+    "name": "N52W007",
+    "bytes": 94935,
+    "sha256": "e53d8175fc55d291f503f098872e87bb5ce2f716d7a3620646e744629182c119"
+   },
+   {
+    "name": "N52W006",
+    "bytes": 4017,
+    "sha256": "8107f39f3766899b52b83c8f112dec1d427bfbfa421fa9e67bdf9a836725842a"
+   },
+   {
+    "name": "N51W011",
+    "bytes": 10892,
+    "sha256": "d6180563e72eecf4d5ed7c7641417e7ba28f87fbbd69311e54fa2f6506591e14"
+   },
+   {
+    "name": "N51W010",
+    "bytes": 44319,
+    "sha256": "1a2d4fded0478ff33fc5b632c2689756c3c65b0ef99a1ff959e9129c66edee9f"
+   },
+   {
+    "name": "N51W009",
+    "bytes": 47734,
+    "sha256": "be65d61da52947dc9d843236a2b866f7a01ade66025c2704c4294360709b77d2"
+   },
+   {
+    "name": "N51W008",
+    "bytes": 6872,
+    "sha256": "1c738976e632d4fc6532fb588ef156c0527c4c3fef1933887e57a31223302e3a"
+   },
+   {
+    "name": "N51W006",
+    "bytes": 14685,
+    "sha256": "d2671ff85680e4b36532625ef2836739a0faf47e3bca371c4b963e42a368402c"
+   }
+  ],
+  "30": [
+   {
+    "name": "N52W010",
+    "bytes": 334847,
+    "sha256": "7dba675c3cffe5035e3dfb318f9663dcfc2e7358149469530e8609eb52e88bea"
+   },
+   {
+    "name": "N51W010",
+    "bytes": 212762,
+    "sha256": "a89ded67d653fadb9e3b126ef87c217b118ce288df02153e240b7e305a2d8cef"
+   }
+  ]
+ },
  "peaks": {
-  "path": "peaks/IE.202611301351.sqlite.deflate",
-  "bytes": 457890,
-  "uncompressed_bytes": 1171456,
-  "sha256": "ae00765bf32580be536f413f1eff3da70b99c99e7c676ae5f0d70b8d65d2d21b",
+  "path": "peaks/IE.202612071817.sqlite.deflate",
+  "bytes": 2643041,
+  "uncompressed_bytes": 3710976,
+  "sha256": "e264964ae995dba8dd9b5e5275330e6a5083e004081ed80a291d933064e1c6d5",
   "count": 3496,
   "huts": 25,
+  "waterway_tiles": 25,
   "schema_version": 1
  },
  "neighbours": [
