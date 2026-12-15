@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "AT",
  "name": "Austria",
- "built_at": "2026-12-07T13:36:53Z",
+ "built_at": "2026-12-14T19:27:17Z",
  "buffer_km": 50,
  "bbox": [
   9.5212,
@@ -594,12 +594,12 @@
   ]
  },
  "peaks": {
-  "path": "peaks/AT.202612071336.sqlite.deflate",
-  "bytes": 19915286,
-  "uncompressed_bytes": 32608256,
-  "sha256": "838aca5a8e400199be17ef186381286ca7f4c0f039edf56ee430c14dfbd3093a",
-  "count": 57491,
-  "huts": 13599,
+  "path": "peaks/AT.202612141927.sqlite.deflate",
+  "bytes": 19890021,
+  "uncompressed_bytes": 32141312,
+  "sha256": "69da21a5f7aeff9c6bc417740f8980a9e866d5edc7349efde1152668c79f3d50",
+  "count": 57529,
+  "huts": 13605,
   "waterway_tiles": 35,
   "schema_version": 1
  },

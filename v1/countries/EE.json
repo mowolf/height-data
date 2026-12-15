@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "EE",
  "name": "Estonia",
- "built_at": "2026-12-07T14:19:51Z",
+ "built_at": "2026-12-14T20:28:34Z",
  "buffer_km": 50,
  "bbox": [
   21.8324,
@@ -301,11 +301,11 @@
   ]
  },
  "peaks": {
-  "path": "peaks/EE.202612071419.sqlite.deflate",
-  "bytes": 1407484,
-  "uncompressed_bytes": 1839104,
-  "sha256": "522d25b916925e7c1777ed2c63c5c5c40d6d0d875cf3b420106a74cc28ff4da7",
-  "count": 1177,
+  "path": "peaks/EE.202612142028.sqlite.deflate",
+  "bytes": 1404038,
+  "uncompressed_bytes": 1843200,
+  "sha256": "a7e13f544602cdb7a56040ab879fefda377436962ac228cb109656a19b25b711",
+  "count": 1182,
   "huts": 94,
   "waterway_tiles": 28,
   "schema_version": 1

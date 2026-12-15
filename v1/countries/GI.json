@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "GI",
  "name": "Gibraltar",
- "built_at": "2026-12-07T15:39:58Z",
+ "built_at": "2026-12-14T23:30:00Z",
  "buffer_km": 50,
  "bbox": [
   -5.3584,
@@ -104,10 +104,10 @@
   ]
  },
  "peaks": {
-  "path": "peaks/GI.202612071539.sqlite.deflate",
-  "bytes": 492460,
-  "uncompressed_bytes": 839680,
-  "sha256": "410e824416ed8d8ad915396491bff6eb8e6dfa4238c58ef71d44652b68e43168",
+  "path": "peaks/GI.202612142330.sqlite.deflate",
+  "bytes": 495819,
+  "uncompressed_bytes": 831488,
+  "sha256": "a2f0a3d02e6149254978f522cfa1baeb6f7d5f9828ad42ba6a48da5cffd42eed",
   "count": 1336,
   "huts": 58,
   "waterway_tiles": 4,

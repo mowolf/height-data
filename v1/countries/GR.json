@@ -2,7 +2,7 @@
  "format_version": 1,
  "code": "GR",
  "name": "Greece",
- "built_at": "2026-12-07T16:16:14Z",
+ "built_at": "2026-12-14T23:35:28Z",
  "buffer_km": 50,
  "bbox": [
   19.6265,
@@ -1124,11 +1124,11 @@
   ]
  },
  "peaks": {
-  "path": "peaks/GR.202612071616.sqlite.deflate",
-  "bytes": 5153753,
-  "uncompressed_bytes": 8486912,
-  "sha256": "f6e2de8f4e40b2dcb18e45b66cd866231a7f7db0729070f5a30d134f510a3087",
-  "count": 16246,
+  "path": "peaks/GR.202612142335.sqlite.deflate",
+  "bytes": 5089527,
+  "uncompressed_bytes": 8200192,
+  "sha256": "daba44f0cfb5f39953b06d4a005429d2f585077f495f1e46a4ea570a1338d67b",
+  "count": 16257,
   "huts": 858,
   "waterway_tiles": 61,
   "schema_version": 1
